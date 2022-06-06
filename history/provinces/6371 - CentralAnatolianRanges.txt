@@ -1,4 +1,4 @@
-#6371 - Lake_Eber
+#6371 - Central Anatolian Ranges
 
 discovered_by = western
 discovered_by = eastern
