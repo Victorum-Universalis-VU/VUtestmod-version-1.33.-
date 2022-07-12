@@ -63245,9 +63245,13 @@ defined_text = {
 		localisation_key = string_galician_ms_FR
 		trigger = { OR = { primary_culture = galician culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_ms_FR
+	#	trigger = { OR = { primary_culture = andalusi_culture culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_ms_FR
-		trigger = { OR = { primary_culture = andalusi_culture culture = andalusi_culture } }
+		trigger = { OR = { primary_culture = andalucian culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -64839,9 +64843,13 @@ defined_text = {
 		localisation_key = string_galician_fs_FR
 		trigger = { OR = { primary_culture = galician culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fs_FR
+	#	trigger = { OR = { primary_culture = andalusi_culture culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_fs_FR
-		trigger = { OR = { primary_culture = andalusi_culture culture = andalusi_culture } }
+		trigger = { OR = { primary_culture = andalucian culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_fs_FR
@@ -66433,9 +66441,13 @@ defined_text = {
 		localisation_key = string_galician_mp_FR
 		trigger = { OR = { primary_culture = galician culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_mp_FR
+	#	trigger = { OR = { primary_culture = andalusi_culture culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_mp_FR
-		trigger = { OR = { primary_culture = andalusi_culture culture = andalusi_culture } }
+		trigger = { OR = { primary_culture = andalucian culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -68027,9 +68039,13 @@ defined_text = {
 		localisation_key = string_galician_fp_FR
 		trigger = { OR = { primary_culture = galician culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fp_FR
+	#	trigger = { OR = { primary_culture = andalusi_culture culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_fp_FR
-		trigger = { OR = { primary_culture = andalusi_culture culture = andalusi_culture } }
+		trigger = { OR = { primary_culture = andalucian culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_fp_FR
@@ -138541,9 +138557,13 @@ defined_text = {
 		localisation_key = string_galician_ms_FR
 		trigger = { employed_advisor = { category = ADM culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_ms_FR
+	#	trigger = { employed_advisor = { category = ADM culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_ms_FR
-		trigger = { employed_advisor = { category = ADM culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = ADM culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -140135,9 +140155,13 @@ defined_text = {
 		localisation_key = string_galician_fs_FR
 		trigger = { employed_advisor = { category = ADM culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fs_FR
+	#	trigger = { employed_advisor = { category = ADM culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_fs_FR
-		trigger = { employed_advisor = { category = ADM culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = ADM culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_fs_FR
@@ -141729,9 +141753,13 @@ defined_text = {
 		localisation_key = string_galician_mp_FR
 		trigger = { employed_advisor = { category = ADM culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_mp_FR
+	#	trigger = { employed_advisor = { category = ADM culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_mp_FR
-		trigger = { employed_advisor = { category = ADM culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = ADM culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -143323,9 +143351,13 @@ defined_text = {
 		localisation_key = string_galician_fp_FR
 		trigger = { employed_advisor = { category = ADM culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fp_FR
+	#	trigger = { employed_advisor = { category = ADM culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_fp_FR
-		trigger = { employed_advisor = { category = ADM culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = ADM culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_fp_FR
@@ -144922,9 +144954,13 @@ defined_text = {
 		localisation_key = string_galician_ms_FR
 		trigger = { employed_advisor = { category = DIP culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_ms_FR
+	#	trigger = { employed_advisor = { category = DIP culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_ms_FR
-		trigger = { employed_advisor = { category = DIP culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = DIP culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -146516,9 +146552,13 @@ defined_text = {
 		localisation_key = string_galician_fs_FR
 		trigger = { employed_advisor = { category = DIP culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fs_FR
+	#	trigger = { employed_advisor = { category = DIP culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_fs_FR
-		trigger = { employed_advisor = { category = DIP culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = DIP culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_fs_FR
@@ -148110,9 +148150,13 @@ defined_text = {
 		localisation_key = string_galician_mp_FR
 		trigger = { employed_advisor = { category = DIP culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_mp_FR
+	#	trigger = { employed_advisor = { category = DIP culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_mp_FR
-		trigger = { employed_advisor = { category = DIP culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = DIP culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -149704,9 +149748,13 @@ defined_text = {
 		localisation_key = string_galician_fp_FR
 		trigger = { employed_advisor = { category = DIP culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fp_FR
+	#	trigger = { employed_advisor = { category = DIP culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_fp_FR
-		trigger = { employed_advisor = { category = DIP culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = DIP culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_fp_FR
@@ -151303,9 +151351,13 @@ defined_text = {
 		localisation_key = string_galician_ms_FR
 		trigger = { employed_advisor = { category = MIL culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_ms_FR
+	#	trigger = { employed_advisor = { category = MIL culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_ms_FR
-		trigger = { employed_advisor = { category = MIL culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = MIL culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -152897,9 +152949,13 @@ defined_text = {
 		localisation_key = string_galician_fs_FR
 		trigger = { employed_advisor = { category = MIL culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fs_FR
+	#	trigger = { employed_advisor = { category = MIL culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_fs_FR
-		trigger = { employed_advisor = { category = MIL culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = MIL culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_fs_FR
@@ -154491,9 +154547,13 @@ defined_text = {
 		localisation_key = string_galician_mp_FR
 		trigger = { employed_advisor = { category = MIL culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_mp_FR
+	#	trigger = { employed_advisor = { category = MIL culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_mp_FR
-		trigger = { employed_advisor = { category = MIL culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = MIL culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -156085,9 +156145,13 @@ defined_text = {
 		localisation_key = string_galician_fp_FR
 		trigger = { employed_advisor = { category = MIL culture = galician } }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fp_FR
+	#	trigger = { employed_advisor = { category = MIL culture = andalusi_culture } }
+	#}
 	text = {
 		localisation_key = string_andalucian_fp_FR
-		trigger = { employed_advisor = { category = MIL culture = andalusi_culture } }
+		trigger = { employed_advisor = { category = MIL culture = andalucian } }
 	}
 	text = {
 		localisation_key = string_portugese_fp_FR
@@ -157684,9 +157748,13 @@ defined_text = {
 		localisation_key = string_galician_ms_FR
 		trigger = { ruler_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_ms_FR
+	#	trigger = { ruler_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_ms_FR
-		trigger = { ruler_culture = andalusi_culture }
+		trigger = { ruler_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -159278,9 +159346,13 @@ defined_text = {
 		localisation_key = string_galician_fs_FR
 		trigger = { ruler_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fs_FR
+	#	trigger = { ruler_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_fs_FR
-		trigger = { ruler_culture = andalusi_culture }
+		trigger = { ruler_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_fs_FR
@@ -160872,9 +160944,13 @@ defined_text = {
 		localisation_key = string_galician_mp_FR
 		trigger = { ruler_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_mp_FR
+	#	trigger = { ruler_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_mp_FR
-		trigger = { ruler_culture = andalusi_culture }
+		trigger = { ruler_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -162466,9 +162542,13 @@ defined_text = {
 		localisation_key = string_galician_fp_FR
 		trigger = { ruler_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fp_FR
+	#	trigger = { ruler_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_fp_FR
-		trigger = { ruler_culture = andalusi_culture }
+		trigger = { ruler_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_fp_FR
@@ -164065,9 +164145,13 @@ defined_text = {
 		localisation_key = string_galician_ms_FR
 		trigger = { consort_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_ms_FR
+	#	trigger = { consort_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_ms_FR
-		trigger = { consort_culture = andalusi_culture }
+		trigger = { consort_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -165659,9 +165743,13 @@ defined_text = {
 		localisation_key = string_galician_fs_FR
 		trigger = { consort_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fs_FR
+	#	trigger = { consort_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_fs_FR
-		trigger = { consort_culture = andalusi_culture }
+		trigger = { consort_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_fs_FR
@@ -167253,9 +167341,13 @@ defined_text = {
 		localisation_key = string_galician_mp_FR
 		trigger = { consort_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_mp_FR
+	#	trigger = { consort_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_mp_FR
-		trigger = { consort_culture = andalusi_culture }
+		trigger = { consort_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -168847,9 +168939,13 @@ defined_text = {
 		localisation_key = string_galician_fp_FR
 		trigger = { consort_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fp_FR
+	#	trigger = { consort_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_fp_FR
-		trigger = { consort_culture = andalusi_culture }
+		trigger = { consort_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_fp_FR
@@ -170446,9 +170542,13 @@ defined_text = {
 		localisation_key = string_galician_ms_FR
 		trigger = { heir_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_ms_FR
+	#	trigger = { heir_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_ms_FR
-		trigger = { heir_culture = andalusi_culture }
+		trigger = { heir_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -172040,9 +172140,13 @@ defined_text = {
 		localisation_key = string_galician_fs_FR
 		trigger = { heir_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fs_FR
+	#	trigger = { heir_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_fs_FR
-		trigger = { heir_culture = andalusi_culture }
+		trigger = { heir_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_fs_FR
@@ -173634,9 +173738,13 @@ defined_text = {
 		localisation_key = string_galician_mp_FR
 		trigger = { heir_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_mp_FR
+	#	trigger = { heir_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_mp_FR
-		trigger = { heir_culture = andalusi_culture }
+		trigger = { heir_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_m_FR
@@ -175228,9 +175336,13 @@ defined_text = {
 		localisation_key = string_galician_fp_FR
 		trigger = { heir_culture = galician }
 	}
+	#text = {
+	#	localisation_key = string_andalucian_fp_FR
+	#	trigger = { heir_culture = andalusi_culture }
+	#}
 	text = {
 		localisation_key = string_andalucian_fp_FR
-		trigger = { heir_culture = andalusi_culture }
+		trigger = { heir_culture = andalucian }
 	}
 	text = {
 		localisation_key = string_portugese_fp_FR
